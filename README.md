@@ -43,13 +43,13 @@ The home page introduces the project and provides navigation to the Business Ove
 
 ### Business Overview
 
-![IKEA eCommerce business overview dashboard](./assets/IKEA%20Overview%20Page.png)
+![IKEA eCommerce business overview dashboard](./screenshots/business-overview.png)
 
 The overview page presents overall business performance, revenue trends and country or product-level performance.
 
 ### RFM Analysis
 
-![IKEA RFM customer segmentation dashboard](./assets/IKEA%20RFM.png)
+![IKEA RFM customer segmentation dashboard](./screenshots/rfm-analysis.png)
 
 The RFM page analyzes customer segments, customer value, purchase behavior and churn status.
 
@@ -233,6 +233,9 @@ IKEA project/
 |   |-- IKEA ECOMMERCE DASHBOARD.pbix
 |   |-- IKEA ECOMMERCE DASHBOARD.pdf
 |   `-- IKEA Project Theme.json
+|-- screenshots/
+|   |-- business-overview.png
+|   `-- rfm-analysis.png
 `-- assets/
     |-- IKEA Logo.png
     |-- IKEA Home Page.png
