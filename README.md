@@ -3,9 +3,7 @@
 **Author:** [Rahul Singh Gour](https://www.linkedin.com/in/rahulsinghgour?utm_source=share_via&utm_content=profile&utm_medium=member_android)  
 **GitHub:** [github.com/rahulsinghgour-star](https://github.com/rahulsinghgour-star)
 
-<p>
-  <img src="assets/IKEA%20Home%20Page.png" alt="IKEA Customer Analytics dashboard home page" width="850">
-</p>
+![IKEA Customer Analytics dashboard home page](./assets/IKEA%20Home%20Page.png)
 
 An end-to-end data analyst practice project that uses **SQL, Python, Pandas, Excel and Power BI** to explore eCommerce transactions and understand customer behavior through RFM segmentation.
 
@@ -39,33 +37,27 @@ The resulting report provides a business view of sales performance and a custome
 
 ### Home Page
 
-<p>
-  <img src="assets/IKEA%20Home%20Page.png" alt="IKEA Customer Analytics home page" width="850">
-</p>
+![IKEA Customer Analytics home page](./assets/IKEA%20Home%20Page.png)
 
 The home page introduces the project and provides navigation to the Business Overview and RFM Analysis pages.
 
 ### Business Overview
 
-<p>
-  <img src="assets/IKEA%20Overview%20Page.png" alt="IKEA eCommerce business overview dashboard" width="850">
-</p>
+![IKEA eCommerce business overview dashboard](./assets/IKEA%20Overview%20Page.png)
 
 The overview page presents overall business performance, revenue trends and country or product-level performance.
 
 ### RFM Analysis
 
-<p>
-  <img src="assets/IKEA%20RFM.png" alt="IKEA RFM customer segmentation dashboard" width="850">
-</p>
+![IKEA RFM customer segmentation dashboard](./assets/IKEA%20RFM.png)
 
 The RFM page analyzes customer segments, customer value, purchase behavior and churn status.
 
 ### Dashboard Files
 
-- [Interactive Power BI report](dashboard/IKEA%20ECOMMERCE%20DASHBOARD.pbix)
-- [Dashboard PDF export](dashboard/IKEA%20ECOMMERCE%20DASHBOARD.pdf)
-- [Power BI theme](dashboard/IKEA%20Project%20Theme.json)
+- [Interactive Power BI report](./dashboard/IKEA%20ECOMMERCE%20DASHBOARD.pbix)
+- [Dashboard PDF export](./dashboard/IKEA%20ECOMMERCE%20DASHBOARD.pdf)
+- [Power BI theme](./dashboard/IKEA%20Project%20Theme.json)
 
 ## Business Questions
 
@@ -189,7 +181,7 @@ The project uses the two-part **Online Retail II** CSV dataset:
 
 The raw records were cleaned and standardized using SQL, then exported as `RetailCleaned.csv`.
 
-No SQL script is included in this repository; the README documents the SQL stage based on the available project outputs.
+The SQL cleaning script and its `RetailCleaned.csv` output are not included in this repository. The cleaned CSV is ignored because it is a generated intermediate file. The committed `EcommerceDashboardData.xlsx` is the enriched dataset used by the dashboard.
 
 ### 3. Python RFM Analysis
 
@@ -234,7 +226,6 @@ IKEA project/
 |   |   |-- online_retail_II page 1.csv
 |   |   `-- online_retail_II page 2.csv
 |   `-- processed/
-|       |-- RetailCleaned.csv
 |       `-- EcommerceDashboardData.xlsx
 |-- notebooks/
 |   `-- IKEA RFM Segmentation.ipynb
@@ -254,8 +245,8 @@ IKEA project/
 ### 1. Clone the Repository
 
 ```powershell
-git clone <your-repository-url>
-cd "<repository-folder>"
+git clone https://github.com/rahulsinghgour-star/IKEA-ECOMMERCE-DASHBOARD.git
+cd IKEA-ECOMMERCE-DASHBOARD
 ```
 
 ### 2. Create a Virtual Environment
@@ -277,7 +268,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/"IKEA RFM Segmentation.ipynb"
 ```
 
-Run the notebook cells in order. The notebook reads `data/processed/RetailCleaned.csv` and writes `data/processed/EcommerceDashboardData.xlsx`.
+Run the notebook cells in order. It expects `data/processed/RetailCleaned.csv`, a headerless CSV with these nine columns in order: `Invoice`, `StockCode`, `Description`, `Quantity`, `InvoiceDate`, `Price`, `Customer_ID`, `Country`, and `SourceSheet`. This generated input is not included in the repository, and the SQL cleaning script that creates it is not included either. Prepare that file separately before running the notebook; otherwise, use the committed `data/processed/EcommerceDashboardData.xlsx` to explore the dashboard data.
 
 ### 5. Open the Power BI Report
 
